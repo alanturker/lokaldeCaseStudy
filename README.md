@@ -1,5 +1,8 @@
 # lokaldeCaseStudy
 
+## Demo
+https://github.com/user-attachments/assets/be42c55e-3e06-48fc-a809-1c5968c1894a
+
 A small SwiftUI case study that implements a Provider (doctor, clinic,
 hospital, pharmacy, laboratory) search flow:
 
